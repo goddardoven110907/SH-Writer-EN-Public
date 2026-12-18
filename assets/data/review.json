@@ -1,0 +1,13 @@
+{
+  "name": "小小书评家",
+  "fields": [
+    {"k": "📖 书名", "key": "title", "hint": "你看的书叫什么？写英文书名或画个封面", "type": "text", "ph": "e.g. The Very Hungry Caterpillar"},
+    {"k": "⭐ 我给它几颗星", "key": "stars", "type": "stars"},
+    {"k": "🙋 里面有谁", "key": "chars", "hint": "主角是谁？", "type": "text", "ph": "e.g. a caterpillar and the moon"},
+    {"k": "📍 在哪里发生", "key": "setting", "hint": "故事发生在哪里？", "type": "text", "ph": "e.g. in a big garden"},
+    {"k": "💗 我最爱的部分", "key": "fav", "hint": "你最喜欢哪一段？", "type": "text", "ph": "e.g. He eats ten cakes!"},
+    {"k": "✍️ 抄下最爱的句子", "key": "quote", "hint": "从书里抄一句你最爱的英文句子（练摘抄）", "type": "text", "ph": "copy one sentence from the book"},
+    {"k": "📣 我推荐吗", "key": "rec", "type": "choice", "opts": ["Yes! Read it!", "Maybe", "Not for me"]}
+  ],
+  "recAudio": ["Yes! Read it!", "Maybe", "Not for me"]
+}

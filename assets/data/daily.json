@@ -1,0 +1,17 @@
+{
+  "frames": [
+    {"f": "I see …", "start": "I see ", "hints": ["a bird", "a big dog", "a red apple", "my mom", "a tall tree", "a little fish"]},
+    {"f": "I have …", "start": "I have ", "hints": ["a new book", "a red bag", "two little cats", "a good friend", "a big apple", "a little dog"]},
+    {"f": "I can …", "start": "I can ", "hints": ["jump high", "swim fast", "sing a song", "ride a bike", "read a book", "draw a cat"]},
+    {"f": "I like … because …", "start": "I like ", "hints": ["ice cream because it is sweet", "my dog because he is cute", "my bike because it is new", "books because they are fun"]},
+    {"f": "Here is …", "start": "Here is ", "hints": ["my cat", "a red apple", "my toy car", "a big cake"]},
+    {"f": "This is my …", "start": "This is my ", "hints": ["friend", "little cat", "new school bag", "blue pen", "warm room", "red kite"]},
+    {"f": "I feel … when …", "start": "I feel ", "hints": ["happy when I play", "sad when it rains", "sleepy after lunch", "excited on my birthday"]},
+    {"f": "If I could fly, I would …", "start": "If I could fly, I would ", "hints": ["fly to the moon", "see my grandma", "touch a cloud", "race with the birds"]},
+    {"f": "Today I learned …", "start": "Today I learned ", "hints": ["a new song", "how to swim", "a new word", "to tie my shoes"]},
+    {"f": "My best friend is … because …", "start": "My best friend is ", "hints": ["Lily because she is kind", "Tom because he plays with me"]},
+    {"f": "I wish …", "start": "I wish ", "hints": ["to have a puppy", "for a sunny day", "to be a bird"]},
+    {"f": "My favorite … is …", "start": "My favorite ", "hints": ["snack is ice cream", "color is pink", "animal is a panda", "book is funny"]}
+  ],
+  "checks": ["我用手指着，出声读了一遍", "第一个字母大写了", "句末穿上小鞋（. ! ?）了"]
+}

@@ -1,0 +1,30 @@
+{
+  "name": "OREO 小饼干",
+  "topics": [
+    {"id": "o01", "q": "最好的零食", "en": "the best snack", "emoji": "🍦",
+     "things": ["ice cream", "apples", "cake", "chips"],
+     "reasons": ["sweet", "cold", "yummy", "healthy", "fun to share", "crunchy"]},
+    {"id": "o02", "q": "最好玩的游戏", "en": "the best game", "emoji": "⚽",
+     "things": ["football", "hide and seek", "swimming", "jump rope"],
+     "reasons": ["fun", "fast", "good for me", "easy to play", "cool", "good for a sunny day"]},
+    {"id": "o03", "q": "最可爱的动物", "en": "the cutest animal", "emoji": "🐼",
+     "things": ["the panda", "the cat", "the rabbit", "the dolphin"],
+     "reasons": ["soft", "cute", "kind", "funny", "clever", "fluffy"]},
+    {"id": "o04", "q": "最好的季节", "en": "the best season", "emoji": "🌸",
+     "things": ["spring", "summer", "autumn", "winter"],
+     "reasons": ["warm", "sunny", "colorful", "not too hot", "fun for snow", "good for kites"]},
+    {"id": "o05", "q": "最好的一天", "en": "the best day", "emoji": "🎂",
+     "things": ["my birthday", "the school trip", "Sunday", "New Year's Day"],
+     "reasons": ["no school", "many gifts", "time with family", "lots of fun", "good food"]},
+    {"id": "o06", "q": "最好学的科目", "en": "the best subject", "emoji": "📚",
+     "things": ["English", "art", "PE", "music", "math"],
+     "reasons": ["fun", "easy for me", "full of songs", "good for running", "like a game"]}
+  ],
+  "examples": ["I eat it every day.", "I play it with my friends.", "My mom gives me one.", "I see it in a book.", "It makes me happy.", "We do it together at home."],
+  "cards": [
+    {"k": "O · 我想说", "hint": "I think ___ is ... 把你选的填进去", "frame": "I think "},
+    {"k": "R · 因为", "hint": "选一个理由：Because it is ...", "frame": "Because it is "},
+    {"k": "E · 举个例子", "hint": "说一个小例子：For example, ...", "frame": "For example, "},
+    {"k": "O · 再说一遍", "hint": "换个说法再说一次你的想法", "frame": "That is why I love "}
+  ]
+}

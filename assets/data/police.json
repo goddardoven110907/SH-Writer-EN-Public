@@ -1,0 +1,24 @@
+{
+  "q": [
+    {"id": "p01", "type": "judge", "text": "A big dog", "a": "frag", "why": "没有动作词（dog 做什么？），它不是完整的句子"},
+    {"id": "p02", "type": "judge", "text": "A big dog barks.", "a": "sent", "why": "有谁（dog）+ 做什么（barks），是完整的句子"},
+    {"id": "p03", "type": "judge", "text": "The cat sleeps.", "a": "sent", "why": "谁（cat）+ 做什么（sleeps），完整"},
+    {"id": "p04", "type": "judge", "text": "The cat on the mat", "a": "frag", "why": "cat 在垫子上，然后呢？没有动作词"},
+    {"id": "p05", "type": "judge", "text": "I can jump.", "a": "sent", "why": "我（I）能跳（jump），完整"},
+    {"id": "p06", "type": "judge", "text": "Jumped very high", "a": "frag", "why": "谁跳得很高？没有 WHO，是碎片"},
+    {"id": "p07", "type": "judge", "text": "My mom reads a book.", "a": "sent", "why": "谁（mom）+ 做什么（reads a book），完整"},
+    {"id": "p08", "type": "judge", "text": "Birds in the sky", "a": "frag", "why": "鸟在天上，做什么呢？没有动作词"},
+    {"id": "p09", "type": "fix", "words": ["my", "name", "is", "Ann"], "err": 0, "fix": "My", "kind": "cap", "why": "句子的第一个字母要大写"},
+    {"id": "p10", "type": "fix", "words": ["we", "like", "to", "play"], "err": 0, "fix": "We", "kind": "cap", "why": "句子的第一个字母要大写"},
+    {"id": "p11", "type": "fix", "words": ["the", "cat", "is", "fat"], "err": 0, "fix": "The", "kind": "cap", "why": "句子的第一个字母要大写"},
+    {"id": "p12", "type": "fix", "words": ["The", "dog", "runs"], "err": -1, "fix": ".", "kind": "dot", "why": "话说完了，句末要穿小鞋（.）"},
+    {"id": "p13", "type": "fix", "words": ["I", "see", "a", "bird"], "err": -1, "fix": ".", "kind": "dot", "why": "话说完了，句末要穿小鞋（.）"},
+    {"id": "p14", "type": "fix", "words": ["She", "is", "my", "mom"], "err": -1, "fix": ".", "kind": "dot", "why": "话说完了，句末要穿小鞋（.）"},
+    {"id": "p15", "type": "fix", "words": ["Tom", "and", "i", "run"], "err": 2, "fix": "I", "kind": "bigI", "why": "英语里的「我」永远是大写 I"},
+    {"id": "p16", "type": "fix", "words": ["i", "like", "my", "cat"], "err": 0, "fix": "I", "kind": "bigI", "why": "英语里的「我」永远是大写 I"},
+    {"id": "p17", "type": "punct", "text": "Where is my cat", "a": "?", "why": "在问「我的猫在哪里」，是问句，用 ?"},
+    {"id": "p18", "type": "punct", "text": "The cat is on the bed", "a": ".", "why": "只是告诉我们猫在哪，不是问句，用 ."},
+    {"id": "p19", "type": "punct", "text": "Do you like apples", "a": "?", "why": "在问「你喜欢苹果吗」，是问句，用 ?"},
+    {"id": "p20", "type": "punct", "text": "I can see a bird", "a": ".", "why": "在说「我能看见一只鸟」，不是问句，用 ."}
+  ]
+}

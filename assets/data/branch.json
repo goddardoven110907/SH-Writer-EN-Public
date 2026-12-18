@@ -1,0 +1,11 @@
+{
+  "name": "双结局故事",
+  "openings": [
+    {"id": "b01", "emoji": "🐱", "start": "One day, I find a little cat in the park.", "fork": "The cat looks at me. What do I do?", "a": "e.g. I take it home. Mom says we can keep it!", "b": "e.g. I give it my sandwich. Now we are friends."},
+    {"id": "b02", "emoji": "🪁", "start": "My new kite flies very, very high.", "fork": "Oh no! The string breaks!", "a": "e.g. The kite falls in a tree. A bird sits on it!", "b": "e.g. I run and run. I catch it! Hooray!"},
+    {"id": "b03", "emoji": "🎒", "start": "On the school trip, I see a little door in the wall.", "fork": "The door is open. Do I go in?", "a": "e.g. I go in. It is a tiny room full of toys!", "b": "e.g. I do not go in. I call my teacher."},
+    {"id": "b04", "emoji": "🐕", "start": "A puppy follows me all the way home.", "fork": "It has no collar. Is it lost?", "a": "e.g. I make a poster. We find its home!", "b": "e.g. We give it water. Dad says it can stay."},
+    {"id": "b05", "emoji": "🌊", "start": "At the beach, I find a big shell.", "fork": "I put it to my ear. I hear something!", "a": "e.g. I hear the sea sing a song to me.", "b": "e.g. I hear a tiny voice say hello!"}
+  ],
+  "frames": {"endA": "Ending A: ", "endB": "Ending B: "}
+}

@@ -1,0 +1,29 @@
+{
+  "name": "故事接龙",
+  "stories": [
+    {"id": "c01", "name": "The Kite", "emoji": "🪁",
+     "lines": ["Mia has a new kite.", "She runs fast.", "The kite goes up, up, up!"],
+     "q": {"pre": "The kite is very high,", "post": "Mia is so happy.", "opts": ["and", "but", "because"], "a": "because", "why": "风筝很高，Mia 所以开心——原因用 because"}},
+    {"id": "c02", "name": "The Little Duck", "emoji": "🦆",
+     "lines": ["A little duck lives on a farm.", "One day it rains and rains.", "The duck wants to play in the water."],
+     "q": {"pre": "The rain is heavy,", "post": "the duck is happy.", "opts": ["but", "so", "because"], "a": "so", "why": "雨很大，所以鸭子开心——结果用 so"}},
+    {"id": "c03", "name": "The Red Apple", "emoji": "🍎",
+     "lines": ["Tom sees a big red apple.", "He wants to eat it.", "The apple is on a tall tree."],
+     "q": {"pre": "Tom is little,", "post": "he cannot reach the apple.", "opts": ["and", "so", "but"], "a": "so", "why": "个子小，所以够不着——结果用 so"}},
+    {"id": "c04", "name": "The Lost Hat", "emoji": "🎩",
+     "lines": ["The wind takes Lily's hat.", "The hat flies over the grass.", "It lands in a tree."],
+     "q": {"pre": "Lily looks up at the tree,", "post": "the hat is too high.", "opts": ["because", "and", "but"], "a": "but", "why": "抬头看了，可是帽子太高——转折用 but"}},
+    {"id": "c05", "name": "Two Dogs", "emoji": "🐶",
+     "lines": ["Max has a black dog.", "Mia has a white dog.", "The two dogs meet in the park."],
+     "q": {"pre": "They sniff each other,", "post": "then they run and play together.", "opts": ["but", "and", "because"], "a": "and", "why": "先闻一闻，然后一起玩——并列接着说用 and"}},
+    {"id": "c06", "name": "The Rainy Day", "emoji": "☔",
+     "lines": ["It rains all day.", "Sam cannot go out to play.", "He is sad at the window."],
+     "q": {"pre": "Sam is sad", "post": "he cannot play outside.", "opts": ["so", "or", "because"], "a": "because", "why": "难过是因为不能出去玩——原因用 because"}},
+    {"id": "c07", "name": "The Cake", "emoji": "🍰",
+     "lines": ["Mom bakes a cake.", "The cake smells so good.", "Dad comes into the kitchen."],
+     "q": {"pre": "First they eat dinner,", "post": "they have the sweet cake.", "opts": ["because", "then", "but"], "a": "then", "why": "先吃饭，然后吃蛋糕——顺序用 then"}},
+    {"id": "c08", "name": "The Puppy School", "emoji": "🐕",
+     "lines": ["The little puppy goes to puppy school.", "It learns to sit.", "It learns to roll over."],
+     "q": {"pre": "Sitting is easy,", "post": "rolling over is hard.", "opts": ["and", "so", "but"], "a": "but", "why": "坐下容易，可是打滚难——转折用 but"}}
+  ]
+}
